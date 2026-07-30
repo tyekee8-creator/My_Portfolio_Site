@@ -209,6 +209,21 @@
   .status-row::before{content:''; width:7px; height:7px; border-radius:50%; background:var(--amber); box-shadow:0 0 0 4px rgba(232,163,61,0.15);}
   .foot-bottom{margin-top:56px; display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px; font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--text-muted); border-top:1px solid var(--line-soft); padding-top:22px;}
 
+  /* ---------- CONTACT FORM ---------- */
+  .form-field{margin-bottom:16px;}
+  .form-field label{
+    display:block; font-family:'JetBrains Mono',monospace; font-size:11px; text-transform:uppercase;
+    letter-spacing:1px; color:var(--text-muted); margin-bottom:7px;
+  }
+  .form-field input, .form-field textarea{
+    width:100%; background:var(--bg); border:1px solid var(--line); border-radius:var(--radius);
+    color:var(--text); font-family:'Inter',sans-serif; font-size:14px; padding:11px 13px;
+    transition:border-color .2s; resize:vertical;
+  }
+  .form-field input:focus, .form-field textarea:focus{outline:none; border-color:var(--cyan);}
+  .form-field input::placeholder, .form-field textarea::placeholder{color:#5A6E82;}
+  .form-note{font-size:12px !important; color:var(--text-muted); margin:12px 0 0 !important; text-align:center; line-height:1.5;}
+
   .reveal{opacity:0; transform:translateY(16px); transition:opacity .6s ease, transform .6s ease;}
   .reveal.in{opacity:1; transform:translateY(0);}
 </style>
@@ -241,6 +256,7 @@
       <p class="hero-desc">Computer Science student at the University of Lay Adventist of Kigali, building web, mobile, and AI-driven solutions — and just as comfortable designing a clean interface as modelling the database behind it.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="mailto:tyekee8@gmail.com">Get In Touch →</a>
+        <a class="btn btn-ghost" href="Thomas_Yekee_Resume.pdf" download>Download Resume ↓</a>
         <a class="btn btn-ghost" href="https://linktr.ee/thomas_yekee" target="_blank" rel="noopener">All Links &amp; Socials</a>
       </div>
     </div>
@@ -382,8 +398,23 @@
       </div>
       <div class="connect-box reveal">
         <div class="status-row">Currently available</div>
-        <p>All my social media and professional profiles — including LinkedIn and GitHub — are collected in one place. Tap through to connect on whichever platform works best for you.</p>
-        <a class="btn btn-primary" style="width:100%; justify-content:center;" href="https://linktr.ee/thomas_yekee" target="_blank" rel="noopener">View All Platforms →</a>
+        <p>Have a role, project, or idea you'd like to talk about? Send a message below — it opens directly in your email app, addressed to me.</p>
+        <form id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="cf-name">Name</label>
+            <input type="text" id="cf-name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-field">
+            <label for="cf-email">Email</label>
+            <input type="email" id="cf-email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-field">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="4" placeholder="Tell me a bit about the opportunity or project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center; cursor:pointer;">Send Message →</button>
+          <p id="cf-note" class="form-note">This opens your default email app with the message pre-filled — nothing is sent from this page directly.</p>
+        </form>
       </div>
     </div>
     <div class="foot-bottom">
@@ -399,6 +430,19 @@
     entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
   },{threshold:0.12});
   items.forEach(i=>io.observe(i));
+
+  const contactForm = document.getElementById('contact-form');
+  if(contactForm){
+    contactForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('cf-name').value.trim();
+      const email = document.getElementById('cf-email').value.trim();
+      const message = document.getElementById('cf-message').value.trim();
+      const subject = encodeURIComponent('Portfolio inquiry from ' + name);
+      const body = encodeURIComponent(message + '\n\n— ' + name + ' (' + email + ')');
+      window.location.href = 'mailto:tyekee8@gmail.com?subject=' + subject + '&body=' + body;
+    });
+  }
 </script>
 
 </body>
