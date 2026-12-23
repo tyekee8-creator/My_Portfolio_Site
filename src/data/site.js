@@ -65,7 +65,6 @@ export const profile = {
 }
 
 export const socials = [
-  { label: 'GitHub', href: 'https://github.com/tyekee8-creator', icon: siGithub },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/thomas-s-yekee-109bba378', icon: siLinkedin },
   { label: 'Linktree (all profiles)', href: 'https://linktr.ee/thomas_yekee', icon: siLinktree },
 ]
@@ -418,3 +417,4 @@ export const certifications = [
     url: 'https://certificates.isoc.org/50b5a2a0-7087-4cac-a884-5bbc8cdd70f5',
   },
 ]
+
