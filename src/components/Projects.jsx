@@ -45,7 +45,7 @@ export default function Projects() {
     <section id="projects" className="py-20 sm:py-28">
       <div className="container-page">
         <SectionHeading title="Featured projects">
-          Live applications across education, healthcare and transport. Each one is deployed and
+          Live applications across education, healthcare, business and transport. Each one is deployed and
           open to explore.
         </SectionHeading>
 
@@ -69,4 +69,5 @@ export default function Projects() {
     </section>
   )
 }
+
 

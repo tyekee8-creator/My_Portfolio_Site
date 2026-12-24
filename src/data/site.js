@@ -204,19 +204,19 @@ export const projects = [
     featured: true,
   },
   {
-    id: 'unimanage',
-    name: 'UniManage',
-    category: 'Education',
-    icon: GraduationCap,
+    id: 'biztrack',
+    name: 'BizTrack Liberia',
+    category: 'Business',
+    icon: Store,
     description:
-      'A student management platform for UNILAK that runs the administrative side of a university from one dashboard.',
+      'A POS, inventory and accounting management system for small and medium businesses in Liberia, such as supermarkets, mini marts, pharmacies, restaurants, wholesalers and electronics shops.',
     features: [
-      'Admissions, attendance and grades',
-      'Tuition tracking and ID cards',
-      'Live analytics for administrators',
+      'Selling, stock and purchasing in one system',
+      'Customers, expenses and reporting',
+      'Supports both USD and Liberian Dollars (LRD)',
     ],
-    stack: ['JavaScript', 'PWA'],
-    live: 'https://student-management-syste-e37c4.web.app/',
+    stack: ['JavaScript'],
+    live: 'https://biztrack-liberia.web.app/',
     deployedOn: 'Firebase Hosting',
   },
   {
@@ -298,14 +298,6 @@ export const moreProjects = [
     icon: LifeBuoy,
     description: 'A full-stack service desk application for organizing service requests and structured service workflows.',
     stack: ['React', 'Express.js', 'SQLite', 'JavaScript'],
-  },
-  {
-    id: 'biztrack',
-    name: 'BizTrack Liberia',
-    category: 'Business management',
-    icon: Store,
-    description: 'A business platform for Liberia covering point-of-sale operations, inventory, sales and accounting.',
-    stack: ['JavaScript'],
   },
   {
     id: 'wayfarer',
@@ -401,6 +393,7 @@ export const certifications = [
     url: 'https://certificates.isoc.org/50b5a2a0-7087-4cac-a884-5bbc8cdd70f5',
   },
 ]
+
 
 
 
