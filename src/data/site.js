@@ -252,19 +252,21 @@ export const projects = [
     deployedOn: 'Firebase Hosting',
   },
   {
-    id: 'kigalicraft',
-    name: 'KigaliCraft',
-    category: 'E-commerce',
-    icon: ShoppingBag,
+    id: 'eduliberia',
+    name: 'EduLiberia',
+    category: 'Education',
+    icon: GraduationCap,
     description:
-      'An e-commerce storefront that connects Rwandan artisans with buyers around the world.',
+      'A school, college and university management system for Liberia. It manages the full academic and administrative lifecycle of an institution in one place, from admission to graduation.',
     features: [
-      'Handwoven baskets, pottery, textiles, jewelry and Imigongo art',
-      'Full shop and cart flow',
+      'Admissions, enrollment, attendance, assessments and GPA-based results',
+      'Role-based access for administrators, registrars, teachers, accountants, students and parents, enforced by Firestore security rules',
+      'USD and LRD billing, payments and PDF receipts',
+      'PDF transcripts with QR-code verification',
     ],
-    stack: ['HTML', 'CSS', 'JavaScript'],
-    live: 'https://kigalicraft.onrender.com/',
-    deployedOn: 'Render',
+    stack: ['React', 'Vite', 'Tailwind CSS', 'Firebase Auth', 'Cloud Firestore'],
+    live: 'https://eduliberia-756dc.web.app/',
+    deployedOn: 'Firebase Hosting',
   },
 ]
 
@@ -312,15 +314,6 @@ export const moreProjects = [
     icon: HeartPulse,
     description:
       'A healthcare management concept for hospitals, clinics and pharmacies, covering patients, staff, appointments, medical records and services.',
-    stack: ['JavaScript'],
-  },
-  {
-    id: 'eduliberia',
-    name: 'EduLiberia',
-    category: 'Education',
-    icon: GraduationCap,
-    description:
-      'An education management platform for Liberian schools, colleges and universities: admissions, enrollment, attendance, grades, fees and transcripts.',
     stack: ['JavaScript'],
   },
   {
@@ -417,4 +410,5 @@ export const certifications = [
     url: 'https://certificates.isoc.org/50b5a2a0-7087-4cac-a884-5bbc8cdd70f5',
   },
 ]
+
 
