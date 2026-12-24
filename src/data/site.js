@@ -236,19 +236,20 @@ export const projects = [
     deployedOn: 'Firebase Hosting',
   },
   {
-    id: 'medicore',
-    name: 'MediCore HMS',
+    id: 'medicare',
+    name: 'MediCare Liberia',
     category: 'Healthcare',
     icon: HeartPulse,
     description:
-      'A hospital management system for clinics and hospitals that brings patient care and back-office work into one admin dashboard.',
+      'A hospital and clinic management system for health facilities in Liberia. It digitises daily work from patient registration to billing, with role-based access and an audit log. A working MVP and demonstration system.',
     features: [
-      'Patient records',
-      'Appointment scheduling',
-      'Doctor management, treatments and billing',
+      'Patient registration, appointments and consultation records',
+      'Laboratory, pharmacy, supplies, wards and bed management',
+      'Billing in USD or LRD with PDF invoices and receipts',
+      'Seven roles enforced by Firestore security rules, plus a patient portal and audit log',
     ],
-    stack: ['HTML', 'CSS', 'JavaScript', 'Firebase'],
-    live: 'https://my-hospital-hms.web.app/',
+    stack: ['React', 'Vite', 'Tailwind CSS', 'Firebase Auth', 'Cloud Firestore'],
+    live: 'https://medicare-liberia.web.app/',
     deployedOn: 'Firebase Hosting',
   },
   {
@@ -304,16 +305,6 @@ export const moreProjects = [
     category: 'Business management',
     icon: Store,
     description: 'A business platform for Liberia covering point-of-sale operations, inventory, sales and accounting.',
-    stack: ['JavaScript'],
-  },
-  {
-    id: 'medicare',
-    name: 'MediCare Liberia',
-    category: 'Healthcare',
-    status: 'Concept',
-    icon: HeartPulse,
-    description:
-      'A healthcare management concept for hospitals, clinics and pharmacies, covering patients, staff, appointments, medical records and services.',
     stack: ['JavaScript'],
   },
   {
@@ -410,6 +401,7 @@ export const certifications = [
     url: 'https://certificates.isoc.org/50b5a2a0-7087-4cac-a884-5bbc8cdd70f5',
   },
 ]
+
 
 
 
