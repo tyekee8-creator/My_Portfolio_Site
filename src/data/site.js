@@ -81,7 +81,7 @@ export const navItems = [
 export const aboutParagraphs = [
   'I am a Software Engineer from Liberia, based in Kigali, Rwanda. I studied Software Engineering at the University of Lay Adventists of Kigali (UNILAK) and defended my thesis on 10 November 2026.',
   'I design, build and deploy web applications from the interface to the database behind it, across education, healthcare, business management, credential verification, transport and e-commerce. In 2026 I worked as a Software Development Intern at the Catholic University of Rwanda, building with React, MySQL and JavaScript.',
-  'I like practical problems, and I care about how software looks as much as how it works. I have designed for a student association since 2024 and run a ministry website since 2022. I want to build useful, secure software that supports digital transformation in Liberia and beyond.',
+  'I like practical problems, and I care about how software looks as much as how it works. I designed for a student association from 2024 to 2025 and have run a ministry website since 2022. I want to build useful, secure software that supports digital transformation in Liberia and beyond.',
 ]
 
 export const aboutFacts = [
@@ -368,7 +368,7 @@ export const experience = [
   {
     role: 'Graphics Designer',
     organisation: 'Liberian Students Association of Rwanda (LIBSAR)',
-    dates: '2024 to present',
+    dates: '2024 to 2025',
     points: ['Designed posters, flyers and branding materials for official events and programs'],
   },
   {
@@ -410,5 +410,6 @@ export const certifications = [
     url: 'https://certificates.isoc.org/50b5a2a0-7087-4cac-a884-5bbc8cdd70f5',
   },
 ]
+
 
 
