@@ -253,20 +253,19 @@ export const projects = [
     deployedOn: 'Firebase Hosting',
   },
   {
-    id: 'eduliberia',
-    name: 'EduLiberia',
+    id: 'unimanage',
+    name: 'UniManage',
     category: 'Education',
     icon: GraduationCap,
     description:
-      'A school, college and university management system for Liberia. It manages the full academic and administrative lifecycle of an institution in one place, from admission to graduation.',
+      'A student management platform for UNILAK that runs the administrative side of a university from one dashboard.',
     features: [
-      'Admissions, enrollment, attendance, assessments and GPA-based results',
-      'Role-based access for administrators, registrars, teachers, accountants, students and parents, enforced by Firestore security rules',
-      'USD and LRD billing, payments and PDF receipts',
-      'PDF transcripts with QR-code verification',
+      'Admissions, attendance and grades',
+      'Tuition tracking and ID cards',
+      'Live analytics for administrators',
     ],
-    stack: ['React', 'Vite', 'Tailwind CSS', 'Firebase Auth', 'Cloud Firestore'],
-    live: 'https://eduliberia-756dc.web.app/',
+    stack: ['JavaScript', 'PWA'],
+    live: 'https://student-management-syste-e37c4.web.app/',
     deployedOn: 'Firebase Hosting',
   },
 ]
@@ -393,6 +392,7 @@ export const certifications = [
     url: 'https://certificates.isoc.org/50b5a2a0-7087-4cac-a884-5bbc8cdd70f5',
   },
 ]
+
 
 
 
